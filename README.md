@@ -1,15 +1,40 @@
-# Mini-projet-crypto
+# Chiffrement Solitaire
 
-Implémentation de l'algorithme de chiffrement du Solitaire inventé par Bruce Schneier. Mini-projet m1
+## Présentation
 
-Sujet: ![ici](M1_projet_24_25.pdf)
+Implémentation en C++ de l’algorithme de chiffrement Solitaire, conçu par Bruce Schneier. Le programme réalise le chiffrement et le déchiffrement de textes selon le principe du jeu de cartes virtuel.
 
-# Instruction de compilation
+## Fonctionnalités
 
-Afin de pouvoir compiler le projet, vous avez besoin (sous Linux) du compilateur `gcc`.
+- Génération de la clé par mélange du jeu virtuel
+- Chiffrement de texte
+- Déchiffrement de texte
+- Interface en ligne de commande
 
-Il suffit d'éxecuter à la racine du projet la commande :  
+## Technologies
 
-```sh
+- C++
+- Algorithmique
+- Cryptographie
+
+## Compilation
+
+Sous Linux :
+
+```bash
 g++ main.cpp -o main
 ```
+
+## Utilisation
+
+```bash
+./main
+```
+
+## Auteur
+
+Thomas Nicolle
+
+## Contexte
+
+Mini-projet universitaire réalisé en Master 1.
